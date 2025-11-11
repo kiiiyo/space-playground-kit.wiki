@@ -10,4 +10,7 @@ Welcome to the Space Playground Kit wiki!
 
 ### Repository
 - [mirai-gikai](https://github.com/team-mirai-volunteer/mirai-gikai)
+- [next-app-router-architecture](https://github.com/YukiOnishi1129/next-app-router-architecture)
+
+
 
