@@ -2,6 +2,10 @@
 
 ## Code Lint & Format
 
+### General Config
+
+- 
+
 ### Next.js
 
 - `eslint-config-next/core-web-vitals`
