@@ -10,3 +10,5 @@
   - aaa
 
 ### TypeScript support
+
+- typescript-eslint
